@@ -1,3 +1,3 @@
 # Welcome to SpinalHDL
 
-The documentation for SpinalHDL is available [here](http://spinalhdl.github.io/SpinalDoc/).
+The documentation for SpinalHDL is available [here](https://spinalhdl.github.io/SpinalDoc-RTD/index.html).
